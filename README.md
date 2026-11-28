@@ -10,13 +10,25 @@
 </h3>
 
 <p align="center">
-  Software Engineering • Web & Mobile Development • Internet of Things
+  Software Engineering • Web & Mobile Development • Internet of Things • Software Quality Assurance
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Education-Universitas%20Esa%20Unggul-71539D?style=flat-square"/>
   <img src="https://img.shields.io/badge/Based%20in-Indonesia-9575CD?style=flat-square"/>
   <img src="https://img.shields.io/badge/Status-Continuous%20Learning-71539D?style=flat-square"/>
+</p>
+
+<p align="center">
+  <a href="https://orcid.org/0009-0006-9358-3920">
+    <img src="https://img.shields.io/badge/ORCID-Researcher%20Profile-A6CE39?style=flat-square&logo=orcid&logoColor=white"/>
+  </a>
+  <a href="https://www.instagram.com/yyzc.adelia_/">
+    <img src="https://img.shields.io/badge/Instagram-yyzc.adelia__-E4405F?style=flat-square&logo=instagram&logoColor=white"/>
+  </a>
+  <a href="mailto:adeliarizkycantikaa@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-9575CD?style=flat-square&logo=gmail&logoColor=white"/>
+  </a>
 </p>
 
 ---
@@ -196,28 +208,60 @@ Repository pembelajaran pengembangan aplikasi mobile menggunakan Flutter dan Dar
 
 ---
 
+
 ## Publikasi Ilmiah
 
 ### From Vulnerability to Resilience: Enhancing Security in Lightweight IoT Protocols
 
-**First Author — Book Chapter | 2026**
-
-**Penerbit:** IGI Global Scientific Publishing
-
-**Judul Buku:**  
-Resilient Healthcare Internet of Things Systems: Architectures, Security, and Trust
-
-Publikasi ini membahas kerentanan keamanan pada protokol IoT ringan serta pendekatan untuk meningkatkan keamanan dan ketahanan sistem.
-
-Kajian juga membahas keseimbangan antara efisiensi komputasi dan keamanan pada perangkat IoT dengan sumber daya terbatas.
-
 <p>
-  <img src="https://img.shields.io/badge/Research-IoT%20Security-71539D?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Publication-Book%20Chapter-9575CD?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Role-First%20Author-71539D?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Role-First%20Author-71539D?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Publication-Book%20Chapter-9575CD?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Year-2026-71539D?style=for-the-badge"/>
 </p>
 
-<!-- Tambahkan DOI atau link resmi publikasi jika tersedia. -->
+| Informasi | Keterangan |
+| :--- | :--- |
+| Jenis Publikasi | Book Chapter |
+| Peran | First Author (Penulis Pertama) |
+| Penerbit | IGI Global Scientific Publishing |
+| Tahun Sitasi | 2026 |
+| Halaman | 53–90 |
+| DOI | 10.4018/979-8-3373-7610-3.ch003 |
+
+**Judul Buku**
+
+*Resilient Healthcare Internet of Things Systems: Architectures, Security, and Trust*
+
+**Tentang Penelitian**
+
+Penelitian ini membahas kerentanan keamanan pada protokol Internet of Things (IoT) ringan, khususnya MQTT, CoAP, LoRaWAN, dan implementasi berbasis DTLS.
+
+Kajian berfokus pada analisis kerentanan, peningkatan ketahanan sistem, serta pendekatan mitigasi keamanan dengan mempertimbangkan keterbatasan sumber daya perangkat IoT.
+
+### Bidang Penelitian
+
+<p>
+  <img src="https://img.shields.io/badge/Internet%20of%20Things-71539D?style=flat-square"/>
+  <img src="https://img.shields.io/badge/IoT%20Security-9575CD?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Cybersecurity-71539D?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Lightweight%20Protocols-9575CD?style=flat-square"/>
+  <img src="https://img.shields.io/badge/System%20Resilience-71539D?style=flat-square"/>
+</p>
+
+### Tautan Publikasi
+
+<p>
+  <a href="https://www.igi-global.com/chapter/from-vulnerability-to-resilience/393357">
+    <img src="https://img.shields.io/badge/IGI%20Global-Lihat%20Publikasi-71539D?style=for-the-badge"/>
+  </a>
+  <a href="https://doi.org/10.4018/979-8-3373-7610-3.ch003">
+    <img src="https://img.shields.io/badge/DOI-Publication-B49AD8?style=for-the-badge&logo=doi&logoColor=white"/>
+  </a>
+  <a href="https://orcid.org/0009-0006-9358-3920">
+    <img src="https://img.shields.io/badge/ORCID-Researcher%20Profile-A6CE39?style=for-the-badge&logo=orcid&logoColor=white"/>
+  </a>
+</p>
+
 
 ---
 
@@ -277,22 +321,53 @@ Mendukung penyampaian informasi, koordinasi internal, komunikasi, dan pelaksanaa
 
 ## Kontak Profesional
 
+Terbuka untuk kesempatan belajar, kolaborasi proyek, diskusi teknologi, dan pengembangan kompetensi di bidang teknologi informasi.
+
 <p align="center">
   <a href="https://github.com/adeliarizkycantika">
     <img src="https://img.shields.io/badge/GitHub-211B35?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
+  <a href="mailto:adeliarizkycantikaa@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://orcid.org/0009-0006-9358-3920">
+    <img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white"/>
+  </a>
+  <a href="https://www.instagram.com/yyzc.adelia_/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+  </a>
 </p>
 
-Informasi email profesional tersedia pada bagian profil GitHub.
+<!--
+Tambahkan LinkedIn setelah profil LinkedIn selesai didesain.
 
-<!-- Tambahkan link LinkedIn apabila tersedia. -->
+<a href="MASUKKAN_LINK_LINKEDIN">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+-->
 
 ---
 
+<!-- ================================================== -->
+<!--                      FOOTER                        -->
+<!-- ================================================== -->
+
 <p align="center">
-  <i>Keep learning, keep building, keep growing.</i>
+  <i>
+    Terus belajar, berkembang, dan menciptakan solusi melalui teknologi.
+  </i>
 </p>
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:211B35,50:71539D,100:B49AD8&height=100&section=footer" alt="Footer"/>
+  <strong>
+    Keep learning, keep building, keep growing.
+  </strong>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=adeliarizkycantika&label=Profile%20Views&color=9575CD&style=flat-square" alt="Profile Views"/>
+</p>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:211B35,50:71539D,100:B49AD8&height=110&section=footer" alt="Footer"/>
 </p>

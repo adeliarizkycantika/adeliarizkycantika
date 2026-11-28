@@ -196,18 +196,49 @@ Proyek ini menerapkan pencatatan dan pencarian data untuk membantu pengelolaan a
 
 ### Flutter Mobile Projects
 
-**Mobile Application Development**
+**Mobile Application Development | Proyek Akademik | Sedang Dikembangkan**
 
-Repository pembelajaran pengembangan aplikasi mobile menggunakan Flutter dan Dart.
+Repository pembelajaran dan pengembangan aplikasi mobile menggunakan Flutter dan Dart, mencakup widget, layout, navigasi, form input, state management, REST API, penyimpanan lokal, dan animasi.
+
+**Featured Project:** TabungKu — aplikasi To-Do List dan manajemen keuangan pribadi yang dikembangkan secara bertahap dari penyimpanan lokal menuju integrasi backend API.
+
+**Teknologi:** Flutter, Dart, Provider, SharedPreferences, SQLite, FastAPI, Python, MySQL, Docker Compose.
+
+**Progress:** Folder praktikum pertemuan 1–7 tersedia. Pengembangan TabungKu Cloud pada pertemuan 8 sedang berlangsung, sedangkan pertemuan 9–14 merupakan roadmap pembelajaran.
 
 <p>
-  <a href="https://github.com/adeliarizkycantika/Pemograman-Mobile-Flutter">
+  <a href="https://github.com/adeliarizkycantika/Pemograman-Flutter-Mobile-Development">
     <img src="https://img.shields.io/badge/Lihat%20Repository-71539D?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://github.com/adeliarizkycantika/Pemograman-Flutter-Mobile-Development/tree/main/lib/Pertemuan7">
+    <img src="https://img.shields.io/badge/TabungKu%20Local-9575CD?style=for-the-badge&logo=flutter&logoColor=white"/>
+  </a>
+  <a href="https://github.com/adeliarizkycantika/Pemograman-Flutter-Mobile-Development/tree/main/tabungku-cloud">
+    <img src="https://img.shields.io/badge/TabungKu%20Cloud-71539D?style=for-the-badge&logo=docker&logoColor=white"/>
   </a>
 </p>
 
 ---
 
+### Sweetbite Cookies — Sistem Transaksi Pembelian Cookies
+
+**Desktop Application | Proyek Akhir Individu | Semester 3**
+
+Aplikasi desktop berbasis Java dan JavaFX yang membantu proses transaksi pembelian cookies melalui antarmuka grafis yang terintegrasi dengan database PostgreSQL.
+
+Fitur utama meliputi pemilihan jenis produk dan varian rasa, perhitungan harga dan diskon, validasi input dan pembayaran, perhitungan uang kembalian, pembuatan struk, serta penyimpanan transaksi.
+
+Proyek ini dikembangkan pada mata kuliah Pemrograman Berorientasi Projek (CR001), dengan fokus pada pemodelan produk, logika transaksi, integrasi database menggunakan JDBC dan PreparedStatement, serta pengujian fungsional berdasarkan skenario pada laporan akhir.
+
+**Teknologi:** Java, JavaFX, FXML, PostgreSQL, JDBC, SQL, pgAdmin.
+
+<p>
+  <a href="https://github.com/adeliarizkycantika/Sweetbite-Cookies-Java">
+    <img src="https://img.shields.io/badge/Lihat%20Repository-71539D?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+---
 
 ## Publikasi Ilmiah
 
@@ -261,7 +292,6 @@ Kajian berfokus pada analisis kerentanan, peningkatan ketahanan sistem, serta pe
     <img src="https://img.shields.io/badge/ORCID-Researcher%20Profile-A6CE39?style=for-the-badge&logo=orcid&logoColor=white"/>
   </a>
 </p>
-
 
 ---
 

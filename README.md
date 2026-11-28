@@ -1,117 +1,261 @@
 
-<!-- HEADER -->
+<!-- BANNER UTAMA -->
+
 <p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:211B35,50:71539D,100:B49AD8&height=230&section=header&text=Adelia%20Rizky%20Cantika&fontSize=42&fontColor=FFFFFF&fontAlignY=35&desc=Aspiring%20Software%20Engineer&descSize=19&descAlignY=55" alt="Profile Banner"/>
 </p>
 
 <h3 align="center">
-  Informatics Engineering Student
+  Mahasiswa Teknik Informatika
 </h3>
 
 <p align="center">
-  Web Development • Mobile Development • Software Quality Assurance
+  Software Engineering • Web & Mobile Development • Internet of Things
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-Software%20Engineering-9575CD?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Education-Universitas%20Esa%20Unggul-71539D?style=flat-square"/>
   <img src="https://img.shields.io/badge/Based%20in-Indonesia-9575CD?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Status-Always%20Learning-9575CD?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Status-Continuous%20Learning-71539D?style=flat-square"/>
 </p>
 
 ---
 
-## About Me
+## Tentang Saya
 
-I am an Informatics Engineering student with a strong interest in software engineering, web development, mobile application development, and software quality assurance.
+Saya merupakan mahasiswa S1 Teknik Informatika Universitas Esa Unggul yang memiliki ketertarikan pada bidang pengembangan perangkat lunak dan sistem informasi.
 
-I enjoy exploring new technologies, developing applications, solving technical problems, and continuously improving my technical and analytical skills.
+Melalui berbagai proyek akademik, saya memiliki pengalaman dalam pengembangan aplikasi berbasis web dan mobile, perancangan dan pengelolaan basis data, serta implementasi Internet of Things (IoT).
 
-- Interested in building functional and user-friendly applications.
-- Exploring web and mobile application development.
-- Learning backend development and REST API integration.
-- Interested in software testing and quality assurance.
-- Continuously improving my software engineering skills.
+Saya juga aktif mempelajari pengembangan backend, REST API, perancangan antarmuka pengguna, dan Software Quality Assurance.
+
+Selain kemampuan teknis, pengalaman organisasi dan kepanitiaan membantu saya mengembangkan kemampuan komunikasi, pemecahan masalah, kerja sama tim, serta kemampuan beradaptasi.
+
+Saya berkomitmen untuk terus belajar, mengembangkan kompetensi, dan menciptakan solusi yang bermanfaat melalui teknologi.
 
 ---
 
-## Technical Skills
+## Pendidikan
 
-### Programming Languages
+**Universitas Esa Unggul**
+
+S1 Teknik Informatika | Fakultas Ilmu Komputer  
+2024 – Sekarang
+
+Bidang pembelajaran yang relevan:
+
+- Algoritma dan Pemrograman
+- Struktur Data dan Pemrograman Berorientasi Objek
+- Basis Data
+- Pemrograman Web dan Mobile
+- Rekayasa dan Pengembangan Perangkat Lunak
+- Software Quality Assurance
+- Analisis dan Perancangan Sistem Informasi
+- Manajemen Proyek Perangkat Lunak
+- Internet of Things
+- Kecerdasan Artifisial dan Data Mining
+
+---
+
+## Keahlian Teknis
+
+| Bidang | Fokus Pengembangan |
+| :--- | :--- |
+| Web Development | Pengembangan aplikasi web dan sistem informasi |
+| Mobile Development | Pengembangan aplikasi mobile lintas platform |
+| Software Engineering | Analisis, perancangan, dan pengembangan perangkat lunak |
+| Backend Development | Pengembangan backend dan integrasi REST API |
+| Database Management | Perancangan dan pengelolaan basis data relasional |
+| UI/UX Design | Perancangan antarmuka dan pengalaman pengguna |
+| Internet of Things | Integrasi perangkat keras dan perangkat lunak |
+| Software Quality Assurance | Pengujian dan evaluasi kualitas perangkat lunak |
+
+---
+
+## Teknologi dan Tools
+
+Teknologi yang pernah digunakan atau dipelajari melalui perkuliahan dan pengembangan proyek.
+
+### Bahasa Pemrograman
 
 <p>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img src="https://skillicons.dev/icons?i=java,python,php,dart"/>
+  <img height="48" src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge"/>
 </p>
 
-### Frameworks & Technologies
+### Teknologi Web
 
 <p>
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Filament-F59E0B?style=for-the-badge&logo=filament&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+  <img src="https://skillicons.dev/icons?i=html,css"/>
+</p>
+
+### Framework dan Library
+
+<p>
+  <img src="https://skillicons.dev/icons?i=laravel,flutter,fastapi"/>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Filament-v3-F59E0B?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/GetX-State%20Management-71539D?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/REST%20API-9575CD?style=for-the-badge"/>
 </p>
 
-### Database Management
+### Basis Data
 
 <p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres"/>
+</p>
+
+<p>
   <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white"/>
 </p>
 
 ### Development Tools
 
 <p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white"/>
-  <img src="https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white"/>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,nginx,vscode,androidstudio"/>
 </p>
 
-### Exploring Software Quality Assurance
+### UI/UX Design
+
+<p>
+  <img src="https://skillicons.dev/icons?i=figma"/>
+</p>
+
+### Software Quality Assurance
 
 <p>
   <img src="https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white"/>
   <img src="https://img.shields.io/badge/Apache%20JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Functional%20Testing-9575CD?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Performance%20Testing-71539D?style=for-the-badge"/>
+</p>
+
+### Data Mining dan Networking
+
+<p>
+  <img src="https://img.shields.io/badge/WEKA-Data%20Mining-347DB5?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Orange-Data%20Mining-DF792B?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Cisco-Packet%20Tracer-1689B4?style=for-the-badge&logo=cisco&logoColor=white"/>
 </p>
 
 ---
 
-## Areas of Interest
+## Pengalaman Proyek
 
-| Field | Focus |
-| :--- | :--- |
-| Web Development | Web applications and backend systems |
-| Mobile Development | Cross-platform mobile applications |
-| Software Engineering | Software analysis, design, and development |
-| Database Management | Relational databases and data management |
-| Software Quality Assurance | Functional testing and performance testing |
-| Development Environment | Containers and version control |
+### Meal Plan — Sistem Perencanaan Pola Makan Sehat
+
+**Web Application | Capstone Project | Juli 2026**
+
+Aplikasi berbasis web yang membantu pengguna merencanakan pola makan berdasarkan data tubuh dan kebutuhan kalori harian.
+
+Fitur utama meliputi pengelolaan profil, perhitungan kebutuhan kalori, koleksi makanan, rencana makan, pencatatan konsumsi, daftar belanja, dan panel administrator.
+
+**Teknologi:** Laravel, PHP, Filament, Livewire, Blade, MariaDB, Docker, Nginx, REST API.
+
+**Deployment:** Pernah dideploy menggunakan VPS. Live demo saat ini tidak tersedia karena masa aktif hosting telah berakhir.
+
+**Repository:** Sementara bersifat Private.
 
 ---
 
-## Featured Projects
+### Fire Detection dan Pemadaman Api Otomatis Berbasis IoT
 
-| Project | Technology | Repository |
-| :--- | :--- | :---: |
-| Mobile Programming | Dart, Flutter | [View Project](https://github.com/adeliarizkycantika/Pemograman-Mobile-Flutter) |
-| Payment System | PHP | [View Project](https://github.com/adeliarizkycantika/system-payment) |
-| Web Development Project | Blade | [View Project](https://github.com/adeliarizkycantika/project) |
-| SIMANIS 2026 | PHP | [View Project](https://github.com/adeliarizkycantika/simanis-2026) |
+**Internet of Things | Proyek Akademik | Juli 2026**
 
-<p align="center">
-  <a href="https://github.com/adeliarizkycantika?tab=repositories">
-    <img src="https://img.shields.io/badge/View%20All%20Repositories-71539D?style=for-the-badge&logo=github&logoColor=white"/>
+Sistem pendeteksi kebakaran berbasis Internet of Things yang memanfaatkan sensor dan mikrokontroler untuk mendeteksi keberadaan api serta menjalankan mekanisme pemadaman otomatis sebagai respons awal.
+
+Proyek ini menggabungkan perangkat keras dan perangkat lunak untuk mendukung fungsi sistem.
+
+**Source code:** Tidak tersedia pada profil ini.
+
+---
+
+### Sistem Perpustakaan SMA
+
+**Information System | Proyek Akademik | Juli 2026**
+
+Sistem informasi perpustakaan untuk mendukung pengelolaan data buku, anggota, peminjaman, dan pengembalian.
+
+Proyek ini menerapkan pencatatan dan pencarian data untuk membantu pengelolaan administrasi perpustakaan secara terstruktur.
+
+**Portofolio:** Berbasis dokumentasi proyek.
+
+---
+
+### Flutter Mobile Projects
+
+**Mobile Application Development**
+
+Repository pembelajaran pengembangan aplikasi mobile menggunakan Flutter dan Dart.
+
+<p>
+  <a href="https://github.com/adeliarizkycantika/Pemograman-Mobile-Flutter">
+    <img src="https://img.shields.io/badge/Lihat%20Repository-71539D?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
+</p>
+
+---
+
+## Publikasi Ilmiah
+
+### From Vulnerability to Resilience: Enhancing Security in Lightweight IoT Protocols
+
+**First Author — Book Chapter | 2026**
+
+**Penerbit:** IGI Global Scientific Publishing
+
+**Judul Buku:**  
+Resilient Healthcare Internet of Things Systems: Architectures, Security, and Trust
+
+Publikasi ini membahas kerentanan keamanan pada protokol IoT ringan serta pendekatan untuk meningkatkan keamanan dan ketahanan sistem.
+
+Kajian juga membahas keseimbangan antara efisiensi komputasi dan keamanan pada perangkat IoT dengan sumber daya terbatas.
+
+<p>
+  <img src="https://img.shields.io/badge/Research-IoT%20Security-71539D?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Publication-Book%20Chapter-9575CD?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Role-First%20Author-71539D?style=flat-square"/>
+</p>
+
+<!-- Tambahkan DOI atau link resmi publikasi jika tersedia. -->
+
+---
+
+## Pengalaman Organisasi
+
+### Staf Perencana Strategi
+
+**Departemen Strategi dan Mitigasi — BEMF Universitas Esa Unggul**  
+Desember 2025 – Sekarang
+
+Berkontribusi dalam penyusunan strategi, perencanaan program kerja, identifikasi potensi kendala, mitigasi, serta evaluasi kegiatan organisasi.
+
+### Public Relations Intern
+
+**Departemen Relasi Publik — BEMF Universitas Esa Unggul**  
+September 2025 – November 2025
+
+Mendukung penyampaian informasi, koordinasi internal, komunikasi, dan pelaksanaan kegiatan organisasi.
+
+### Pengalaman Kepanitiaan
+
+- Moderator — Code Summit
+- Mentor — PKKMB Universitas
+- Divisi Acara — Pra-Faculty
+- Divisi Humas — LTP, LKMM-TD, dan LKMM-TM
+
+---
+
+## Kemampuan Interpersonal
+
+<p>
+  <img src="https://img.shields.io/badge/Problem%20Solving-71539D?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Critical%20Thinking-9575CD?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Communication-71539D?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Teamwork-9575CD?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Adaptability-71539D?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Time%20Management-9575CD?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Attention%20to%20Detail-71539D?style=flat-square"/>
 </p>
 
 ---
@@ -124,20 +268,24 @@ I enjoy exploring new technologies, developing applications, solving technical p
 </p>
 
 <p align="center">
-  <a href="https://github.com/adeliarizkycantika">
-    View my GitHub contributions and activity
+  <a href="https://github.com/adeliarizkycantika?tab=repositories">
+    <img src="https://img.shields.io/badge/Lihat%20Seluruh%20Repository-71539D?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
 
 ---
 
-## Connect With Me
+## Kontak Profesional
 
 <p align="center">
   <a href="https://github.com/adeliarizkycantika">
     <img src="https://img.shields.io/badge/GitHub-211B35?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
+
+Informasi email profesional tersedia pada bagian profil GitHub.
+
+<!-- Tambahkan link LinkedIn apabila tersedia. -->
 
 ---
 

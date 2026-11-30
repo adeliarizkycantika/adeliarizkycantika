@@ -309,6 +309,34 @@ Ruang lingkup pembelajaran juga mencakup penggunaan Model, Controller, Migration
 ---
 
 
+### Personal Portfolio — Dynamic Web Application
+
+**Full Stack Web Development | Academic Project — UTS Pemrograman Web | 2026**
+
+Aplikasi website portofolio pribadi berbasis database yang dikembangkan sebagai bagian dari penilaian Ujian Tengah Semester (UTS) mata kuliah Pemrograman Web.
+
+Website dirancang dengan halaman frontend menggunakan Blade dan Livewire, serta backend berupa Filament Admin Panel untuk pengelolaan konten secara dinamis.
+
+Ruang lingkup pengembangan mencakup Profile Management, Skill Management, Project Management, Contact Message Management, dan User Management.
+
+Source code juga mencakup fitur upload foto profil, gambar project, dokumentasi ERD dan flowchart, pengelolaan status dan progress project, serta dynamic routing berdasarkan slug.
+
+**Teknologi:** Laravel 12, PHP 8.3, Filament 3, Livewire, Blade, MariaDB 10.11, Docker Compose, Nginx, HTML, CSS, JavaScript, SQL.
+
+**Development Environment:** Local Development menggunakan custom local domain `https://uts.test` dengan konfigurasi HTTPS.
+
+**Status:** Academic Project untuk penilaian UTS Pemrograman Web. Source code tersimpan dalam repository Private karena masih memerlukan pemeriksaan keamanan dan privasi sebelum dipublikasikan.
+
+<p>
+  <img src="https://img.shields.io/badge/Academic%20Project-71539D?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Full%20Stack%20Development-9575CD?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Dynamic%20Portfolio-71539D?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Content%20Management-9575CD?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Private%20Repository-211B35?style=flat-square&logo=github&logoColor=white"/>
+</p>
+
+---
+
 ### Profile Management — Web Development Practicum
 
 **Web Development | Academic Practicum | 2026**

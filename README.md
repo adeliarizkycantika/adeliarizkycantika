@@ -308,6 +308,38 @@ Ruang lingkup pembelajaran juga mencakup penggunaan Model, Controller, Migration
 
 ---
 
+
+### Profile Management — Web Development Practicum
+
+**Web Development | Academic Practicum | 2026**
+
+Repository hasil pembelajaran pengembangan aplikasi berbasis web menggunakan Laravel dan Filament, dengan fokus pada pemahaman dasar CRUD, pengelolaan biodata, dan database relasional.
+
+Pengembangan lokal mencakup tujuh modul, yaitu User Management, Profile Management, Student Management, Name Management, Age Management, Hobby Management, dan Status Management.
+
+Praktikum juga mencakup penggunaan Model, Controller, Migration, Seeder, Filament Resource, Role, Permission, serta Authorization Policy.
+
+**Teknologi:** Laravel 12, PHP 8.3, Filament 3, MariaDB 10.11, Docker Compose, Nginx, Blade, Livewire, SQL.
+
+**Development Environment:** Local Development menggunakan custom local domain `https://profile.test` dengan konfigurasi HTTPS.
+
+**Status:** Dokumentasi pembelajaran dan praktikum akademik. Versi GitHub mencakup konfigurasi dasar aplikasi dan User Management, sedangkan enam modul tambahan masih tersimpan pada lingkungan pengembangan lokal.
+
+<p>
+  <img src="https://img.shields.io/badge/Academic%20Practicum-71539D?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Profile%20Management-9575CD?style=flat-square"/>
+  <img src="https://img.shields.io/badge/CRUD%20Operations-71539D?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Local%20Development-9575CD?style=flat-square"/>
+</p>
+
+<p>
+  <a href="https://github.com/adeliarizkycantika/Profile-Management-Practicum-2026">
+    <img src="https://img.shields.io/badge/Lihat%20Repository-71539D?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+---
+
 ## Publikasi Ilmiah
 
 ### From Vulnerability to Resilience: Enhancing Security in Lightweight IoT Protocols

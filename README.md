@@ -274,6 +274,40 @@ Proyek ini menjadi sarana pembelajaran pengembangan aplikasi web, perancangan da
 
 ---
 
+
+### CR001 — Web Programming Practicum
+
+**Web Development | Academic Practicum | Semester 4 | 2026**
+
+Repository hasil pembelajaran dan praktikum mata kuliah Pemrograman Web dengan fokus pada pengembangan aplikasi berbasis web menggunakan Laravel dan Filament.
+
+Praktikum mencakup pengembangan panel administrasi, operasi CRUD data siswa, orang tua, mata pelajaran, jadwal pelajaran, dan akun pengguna.
+
+Ruang lingkup pembelajaran juga mencakup penggunaan Model, Controller, Migration, Seeder, Role, Permission, Authorization Policy, Activity Log, serta konfigurasi lingkungan pengembangan berbasis Docker Compose.
+
+**Teknologi Utama:** Laravel 12, PHP 8.3, Filament 3, MariaDB 10.11, Docker Compose, Nginx, Blade, SQL.
+
+**Layanan Tambahan:** PostgreSQL 15 dan Metabase tersedia dalam konfigurasi pengembangan lokal. Penggunaan dashboard analitik belum diverifikasi.
+
+**Development Environment:** Local Development menggunakan custom local domain `https://crkosongsatu.test` dengan konfigurasi HTTPS.
+
+**Status:** Dokumentasi pembelajaran dan praktikum akademik, bukan aplikasi produksi.
+
+<p>
+  <img src="https://img.shields.io/badge/Academic%20Practicum-71539D?style=flat-square"/>
+  <img src="https://img.shields.io/badge/CRUD%20Operations-9575CD?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Database%20Management-71539D?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Local%20Development-9575CD?style=flat-square"/>
+</p>
+
+<p>
+  <a href="https://github.com/adeliarizkycantika/CR001-Web-Programming-Practicum-2026">
+    <img src="https://img.shields.io/badge/Lihat%20Repository-71539D?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+---
+
 ## Publikasi Ilmiah
 
 ### From Vulnerability to Resilience: Enhancing Security in Lightweight IoT Protocols

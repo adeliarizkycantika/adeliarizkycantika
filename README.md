@@ -164,7 +164,7 @@ Fitur utama meliputi pengelolaan profil, perhitungan kebutuhan kalori, koleksi m
 
 **Teknologi:** Laravel, PHP, Filament, Livewire, Blade, MariaDB, Docker, Nginx, REST API.
 
-**Deployment:** Pernah dideploy menggunakan VPS. Live demo saat ini tidak tersedia karena masa aktif hosting telah berakhir.
+**Deployment:** Pernah dideploy menggunakan VPS dan dapat diakses secara publik melalui layanan hosting selama satu bulan. Saat ini live demo tidak tersedia karena masa aktif hosting telah berakhir.
 
 **Repository:** Sementara bersifat Private.
 
@@ -234,6 +234,40 @@ Proyek ini dikembangkan pada mata kuliah Pemrograman Berorientasi Projek (CR001)
 
 <p>
   <a href="https://github.com/adeliarizkycantika/Sweetbite-Cookies-Java">
+    <img src="https://img.shields.io/badge/Lihat%20Repository-71539D?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+### SIMANIS — Sistem Manajemen Siswa
+
+**Web Application | Academic Learning Project | Semester 4 | 2026**
+
+Proyek pembelajaran dan uji coba pengembangan aplikasi berbasis web pada mata kuliah Pemrograman Web, dengan fokus pada perancangan sistem informasi sekolah menggunakan Laravel dan Filament.
+
+SIMANIS dirancang menggunakan konsep Multi-Role Access Control dengan lima panel pengguna, yaitu Super Admin, Akademik, Guru, Siswa, dan Orang Tua.
+
+Rancangan sistem mencakup pengelolaan data akademik, akun pengguna, kelas, jadwal pembelajaran, nilai, presensi, materi pembelajaran, serta monitoring perkembangan siswa.
+
+Proyek ini menjadi sarana pembelajaran pengembangan aplikasi web, perancangan database relasional, pembagian hak akses pengguna, dokumentasi API, serta konfigurasi lingkungan pengembangan menggunakan Docker Compose dan Nginx.
+
+**Teknologi:** Laravel 12, PHP 8.3, Filament 3, MariaDB 10.11, Docker Compose, Nginx, SQL.
+
+**Development Environment:** Local Development menggunakan custom local domain `https://simanis.test` dengan konfigurasi HTTPS.
+
+**Deployment:** Aplikasi hanya dikembangkan dan dijalankan secara lokal serta belum pernah menggunakan VPS atau layanan hosting publik.
+
+**Status:** Proyek pembelajaran dan uji coba. Rancangan fitur tidak seluruhnya dinyatakan telah selesai diimplementasikan.
+
+<p>
+  <img src="https://img.shields.io/badge/Academic%20Learning-71539D?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Local%20Development-9575CD?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Multi--Role%20Access%20Control-71539D?style=flat-square"/>
+</p>
+
+<p>
+  <a href="https://github.com/adeliarizkycantika/SIMANIS-Web-Development-2026">
     <img src="https://img.shields.io/badge/Lihat%20Repository-71539D?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
